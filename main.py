@@ -24,7 +24,7 @@ def create_user(user: User):
 #     print(f"Creating post: {post}")
 #     return {"post": post}
 
-@app.post("/create-post")
+@app.post("/create-post")   
 def create_post(post: Post):
     print(f"Creating post: {post}")
     return {"post": post}
